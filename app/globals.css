@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-dark text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glow-cyan {
+    text-shadow: 0 0 10px rgba(0, 217, 255, 0.8),
+                 0 0 20px rgba(0, 217, 255, 0.5),
+                 0 0 30px rgba(0, 217, 255, 0.3);
+  }
+
+  .glow-orange {
+    text-shadow: 0 0 10px rgba(255, 107, 53, 0.8),
+                 0 0 20px rgba(255, 107, 53, 0.5);
+  }
+
+  .border-glow-cyan {
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.5),
+                inset 0 0 15px rgba(0, 217, 255, 0.1);
+  }
+
+  .bg-glass {
+    background: rgba(26, 44, 72, 0.4);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 217, 255, 0.2);
+  }
+
+  .orbit-path {
+    stroke: rgba(0, 217, 255, 0.3);
+    stroke-width: 1;
+    fill: none;
+    stroke-dasharray: 5, 5;
+    animation: dash 20s linear infinite;
+  }
+
+  @keyframes dash {
+    to {
+      stroke-dashoffset: -100;
+    }
+  }
+}
